@@ -1,7 +1,7 @@
 variable "resource_prefix" {
   description = "A prefix to add to all resources"
   type        = string
-  default     = "chen0854-a11"
+  default     = "chen0854-a10"
 }
 
 resource "azurerm_resource_group" "rg" {
